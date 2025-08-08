@@ -1,5 +1,5 @@
-# Portfolio
-# 🌟 Portfólio de Projetos - Izane Azevedo
+
+# 🌟 Portfólio de Projetos - Izane Santos
 
 Olá! Sou estudante de *Análise e Desenvolvimento de Sistemas* e estou iniciando minha jornada no mundo da programação.  
 Este repositório reúne meus primeiros projetos e exercícios de *lógica de programação* e *algoritmos*, feitos com base nos meus estudos.
